@@ -1,0 +1,120 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Contact Us - Swiss Capital Guard & Trustees{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>Contact Us</h1>
+        <p>Get in touch with our team of experts</p>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="section contact-section">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <p>
+                    We are here to answer any questions you may have about our services. 
+                    Reach out to us and we'll respond as soon as we can.
+                </p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-item-content">
+                            <h5>Address</h5>
+                            <p>Avenue Gratta-Paille 2<br>1018 Lausanne, Switzerland</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-item-content">
+                            <h5>Phone</h5>
+                            <p><a href="tel:+41216411280">+41 21 641 1280</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-item-content">
+                            <h5>Email</h5>
+                            <p><a href="mailto:info@swiss-trustees.com">info@swiss-trustees.com</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-hours">
+                    <h4 style="margin-bottom: 16px; font-size: 1.1rem;">Office Hours</h4>
+                    <p style="margin-bottom: 8px;"><strong>Monday - Friday:</strong> 9:00 AM - 6:00 PM CET</p>
+                    <p><strong>Saturday - Sunday:</strong> Closed</p>
+                </div>
+            </div>
+            
+            <div class="contact-form-container">
+                <div style="background: var(--bg-light); padding: 40px; border-radius: 8px;">
+                    <h3 style="margin-bottom: 24px;">Send us a Message</h3>
+                    <form class="contact-form" method="post" action="#">
+                        {% csrf_token %}
+                        <div style="margin-bottom: 20px;">
+                            <label for="name" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--text-dark);">Full Name *</label>
+                            <input type="text" id="name" name="name" required 
+                                   style="width: 100%; padding: 12px 16px; border: 1px solid var(--border-light); border-radius: 4px; font-size: 1rem; font-family: inherit;">
+                        </div>
+                        
+                        <div style="margin-bottom: 20px;">
+                            <label for="email" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--text-dark);">Email Address *</label>
+                            <input type="email" id="email" name="email" required 
+                                   style="width: 100%; padding: 12px 16px; border: 1px solid var(--border-light); border-radius: 4px; font-size: 1rem; font-family: inherit;">
+                        </div>
+                        
+                        <div style="margin-bottom: 20px;">
+                            <label for="phone" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--text-dark);">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" 
+                                   style="width: 100%; padding: 12px 16px; border: 1px solid var(--border-light); border-radius: 4px; font-size: 1rem; font-family: inherit;">
+                        </div>
+                        
+                        <div style="margin-bottom: 20px;">
+                            <label for="subject" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--text-dark);">Subject *</label>
+                            <input type="text" id="subject" name="subject" required 
+                                   style="width: 100%; padding: 12px 16px; border: 1px solid var(--border-light); border-radius: 4px; font-size: 1rem; font-family: inherit;">
+                        </div>
+                        
+                        <div style="margin-bottom: 24px;">
+                            <label for="message" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--text-dark);">Message *</label>
+                            <textarea id="message" name="message" rows="5" required 
+                                      style="width: 100%; padding: 12px 16px; border: 1px solid var(--border-light); border-radius: 4px; font-size: 1rem; font-family: inherit; resize: vertical;"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map Section -->
+<section style="height: 400px; background: var(--bg-light);">
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2745.5089676896!2d6.6255!3d46.5275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478c2e3c1c3b6f1f%3A0x0!2sAvenue%20Gratta-Paille%202%2C%201018%20Lausanne%2C%20Switzerland!5e0!3m2!1sen!2s!4v1699999999999!5m2!1sen!2s" 
+        width="100%" 
+        height="100%" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</section>
+{% endblock %}

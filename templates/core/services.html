@@ -1,0 +1,137 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Our Services - Swiss Capital Guard & Trustees{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>Our Services</h1>
+        <p>Comprehensive fiduciary solutions tailored to your unique needs</p>
+    </div>
+</section>
+
+<!-- Main Services Section -->
+<section class="section">
+    <div class="container">
+        <div class="services-intro">
+            <h2>Creation and Management of Trusts, Foundations and Customized Structures</h2>
+            <p>
+                We support the establishment of trusts, foundations, and other tailored patrimonial structures, 
+                with headquarters in Switzerland or other jurisdictions, and governed by Swiss law or by the law 
+                of other jurisdictions, ensuring compliant and professional administration for optimal asset administration.
+            </p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h4>Planning for the Future</h4>
+                <p>We design estate and wealth planning solutions through trusts, foundations, and other entities to ensure generational continuity and asset protection.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h4>Strategic Support for Families and Businesses</h4>
+                <p>We offer advisory services for fiduciary management of corporate participations, corporate governance, and strategic restructuring through trusts and other structures.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-hand-holding-heart"></i>
+                </div>
+                <h4>Solutions for Vulnerable Individuals</h4>
+                <p>We structure trusts, foundations, and other entities to ensure financial security and well-being for individuals with specific needs.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h4>Solutions for Philanthropic Projects</h4>
+                <p>We create and manage trusts, foundations, and structures dedicated to charitable projects and philanthropic initiatives, respecting families' long-term goals and intentions.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <h4>Management of Luxury Assets and Complex Holdings</h4>
+                <p>We provide dedicated administration for artwork, yachts, jewelry, luxury real estate, and other assets through customized patrimonial structures.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h4>Asset Protection</h4>
+                <p>Comprehensive solutions to safeguard your wealth from unforeseen risks, legal claims, and market volatility through strategic trust structures.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Additional Services Details -->
+<section class="section section-light">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-subtitle">What We Offer</span>
+            <h2>Comprehensive Fiduciary Services</h2>
+            <p>Our expertise spans across multiple disciplines to provide you with complete wealth management solutions.</p>
+        </div>
+        
+        <div class="trust-benefits">
+            <div class="trust-benefit">
+                <span class="benefit-number"><i class="fas fa-balance-scale"></i></span>
+                <div class="benefit-content">
+                    <h4>Trust Administration</h4>
+                    <p>Full-service trust administration including asset management, beneficiary distributions, record keeping, tax compliance, and fiduciary accounting with the highest standards of Swiss precision.</p>
+                </div>
+            </div>
+            
+            <div class="trust-benefit">
+                <span class="benefit-number"><i class="fas fa-landmark"></i></span>
+                <div class="benefit-content">
+                    <h4>Foundation Management</h4>
+                    <p>Expert establishment and management of private foundations for charitable purposes, family governance, or asset holding, with full regulatory compliance.</p>
+                </div>
+            </div>
+            
+            <div class="trust-benefit">
+                <span class="benefit-number"><i class="fas fa-file-contract"></i></span>
+                <div class="benefit-content">
+                    <h4>Estate Planning</h4>
+                    <p>Strategic estate planning services that ensure smooth wealth transfer across generations while minimizing tax implications and protecting family harmony.</p>
+                </div>
+            </div>
+            
+            <div class="trust-benefit">
+                <span class="benefit-number"><i class="fas fa-globe"></i></span>
+                <div class="benefit-content">
+                    <h4>International Structuring</h4>
+                    <p>Cross-border wealth structuring solutions that navigate complex international regulations while optimizing asset protection and tax efficiency.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <h3>Ready to Protect Your Wealth?</h3>
+            <p style="color: rgba(255,255,255,0.8);">
+                Contact us today to discuss how our services can help secure your financial future.
+            </p>
+            <br>
+            <a href="{% url 'core:contact' %}" class="btn btn-primary">Talk to Us</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

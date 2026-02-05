@@ -1,0 +1,228 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Swiss Capital Guard & Trustees - Preserving Wealth. Protecting Legacies. Securing Futures.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <span class="hero-subtitle animate-fade-in-up">Swiss excellence in Trust and Global Wealth Management</span>
+            <h1 class="hero-title animate-fade-in-up stagger-1">Preserving Wealth. Protecting Legacies. Securing Futures.</h1>
+            <p class="hero-description animate-fade-in-up stagger-2">
+                Swiss Capital Guard Trustee provides high-level fiduciary services and asset protection solutions 
+                based on the Swiss tradition of precision and discretion.
+            </p>
+            <div class="hero-cta animate-fade-in-up stagger-3">
+                <a href="{% url 'core:contact' %}" class="btn btn-primary">Talk to Us</a>
+                <a href="{% url 'core:services' %}" class="btn btn-outline">Our Services</a>
+            </div>
+        </div>
+        <div class="hero-location animate-fade-in-up stagger-4">
+            <div class="hero-location-icon">
+                <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <p class="hero-location-label">Our Location</p>
+            <h3 class="hero-location-title">Lausanne, Switzerland</h3>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="section about-section">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-content">
+                <span class="section-subtitle">About Swiss Capital Guard and Trustees</span>
+                <h2>Your Trusted Partner in Wealth Protection</h2>
+                <p>
+                    Swiss Capital Guard Trustee was founded with a clear vision: to provide high-level fiduciary 
+                    services and asset protection solutions based on the Swiss tradition of precision and discretion. 
+                    Our team brings together professionals with decades of experience in trust administration, 
+                    succession planning, and safeguarding family wealth. We operate under the supervision of FINMA, 
+                    offering a unique level of security and transparency in the international landscape.
+                </p>
+            </div>
+            <div class="core-values">
+                <div class="core-value-card">
+                    <h5>Discretion</h5>
+                    <p>Absolute confidentiality and data protection in every operation.</p>
+                </div>
+                <div class="core-value-card">
+                    <h5>Expertise</h5>
+                    <p>A team of highly qualified professionals with an international legal, fiscal and financial background.</p>
+                </div>
+                <div class="core-value-card">
+                    <h5>Protection</h5>
+                    <p>Tailored solutions to preserve and grow your wealth, even in complex scenarios.</p>
+                </div>
+                <div class="core-value-card">
+                    <h5>Swiss Standards</h5>
+                    <p>Supervised by FINMA, we operate according to the highest principles of Swiss integrity and transparency.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="section services-section">
+    <div class="container">
+        <div class="services-intro">
+            <h2>Creation and Management of Trusts, Foundations and Customized Structures</h2>
+            <p>
+                We support the establishment of trusts, foundations, and other tailored patrimonial structures, 
+                with headquarters in Switzerland or other jurisdictions, and governed by Swiss law or by the law 
+                of other jurisdictions, ensuring compliant and professional administration for optimal asset administration.
+            </p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h4>Planning for the Future</h4>
+                <p>We design estate and wealth planning solutions through trusts, foundations, and other entities to ensure generational continuity and asset protection.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h4>Strategic Support for Families and Businesses</h4>
+                <p>We offer advisory services for fiduciary management of corporate participations, corporate governance, and strategic restructuring through trusts and other structures.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-hand-holding-heart"></i>
+                </div>
+                <h4>Solutions for Vulnerable Individuals</h4>
+                <p>We structure trusts, foundations, and other entities to ensure financial security and well-being for individuals with specific needs.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h4>Solutions for Philanthropic Projects</h4>
+                <p>We create and manage trusts, foundations, and structures dedicated to charitable projects and philanthropic initiatives, respecting families' long-term goals and intentions.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <h4>Management of Luxury Assets and Complex Holdings</h4>
+                <p>We provide dedicated administration for artwork, yachts, jewelry, luxury real estate, and other assets through customized patrimonial structures.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h4>Asset Protection</h4>
+                <p>Comprehensive solutions to safeguard your wealth from unforeseen risks, legal claims, and market volatility through strategic trust structures.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Journey Section -->
+<section class="section journey-section">
+    <div class="container">
+        <div class="journey-content">
+            <span class="section-subtitle">Our Services</span>
+            <h2>Discover Our Journey So Far</h2>
+            <p>
+                We believe that everyone has the potential to achieve greatness and fulfill their dreams. 
+                That's why we are committed to providing innovative solutions and exceptional services that 
+                empower individuals to overcome obstacles and turn their aspirations into reality. With a strong 
+                focus on customer satisfaction and a team of experienced professionals, we strive to deliver 
+                unparalleled results and make a positive impact in the lives of our clients. Join us on this 
+                journey of empowerment, and let us help you make your dreams come true.
+            </p>
+            <br>
+            <a href="{% url 'core:about' %}" class="btn btn-outline-dark">About Us</a>
+        </div>
+    </div>
+</section>
+
+<!-- Trust Benefits Section -->
+<section class="section trust-section">
+    <div class="container">
+        <div class="trust-intro">
+            <span class="section-subtitle">About Us</span>
+            <p class="section-description" style="font-style: italic; margin-bottom: 8px;">A Legacy of Expertise. A Future with Economic Certainty.</p>
+            <h2>Why Set Up a Trust?</h2>
+            <p>
+                Establishing a trust is a strategic choice for protecting and managing family and business wealth. 
+                This solution offers numerous advantages, including:
+            </p>
+        </div>
+        
+        <div class="trust-benefits">
+            <div class="trust-benefit">
+                <span class="benefit-number">1</span>
+                <div class="benefit-content">
+                    <h4>Asset Protection</h4>
+                    <p>Assets placed in a trust are segregated from the settlor's personal estate, providing effective protection against claims from third parties or creditors. This mechanism ensures that the assets are safeguarded from unforeseen legal or financial risks.</p>
+                </div>
+            </div>
+            
+            <div class="trust-benefit">
+                <span class="benefit-number">2</span>
+                <div class="benefit-content">
+                    <h4>Efficient Succession Planning</h4>
+                    <p>A trust allows for an orderly management of generational wealth transfer, ensuring that the settlor's wishes are respected and minimizing potential conflicts among heirs. Additionally, it facilitates continuity in the management of family businesses.</p>
+                </div>
+            </div>
+            
+            <div class="trust-benefit">
+                <span class="benefit-number">3</span>
+                <div class="benefit-content">
+                    <h4>Flexibility and Adaptability</h4>
+                    <p>Thanks to its versatile nature, a trust can be tailored to meet specific needs, such as protecting vulnerable individuals, managing assets across jurisdictions, or achieving philanthropic goals.</p>
+                </div>
+            </div>
+            
+            <div class="trust-benefit">
+                <span class="benefit-number">4</span>
+                <div class="benefit-content">
+                    <h4>Confidentiality</h4>
+                    <p>The trust structure ensures a high level of discretion, keeping information about assets and beneficiaries confidential. This aspect is particularly valued by individuals and families seeking to maintain privacy.</p>
+                </div>
+            </div>
+            
+            <div class="trust-benefit">
+                <span class="benefit-number">5</span>
+                <div class="benefit-content">
+                    <h4>Tax Efficiency</h4>
+                    <p>A trust, when properly structured, can provide significant tax advantages by optimizing the tax burden on wealth and inheritance. Professional advice is essential to ensure compliance with tax regulations.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 60px;">
+            <a href="{% url 'core:trust_essentials' %}" class="btn btn-outline-dark">Trust Essentials</a>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <p style="color: rgba(255,255,255,0.7); margin-bottom: 8px;">
+                Entrusting your assets to a professional and regulated trustee, such as <strong style="color: #fff;">Swiss Capital Guard Trustee</strong>, 
+                ensures expert and compliant management, offering peace of mind and security in protecting your wealth.
+            </p>
+            <h3>CONTACT US NOW:</h3>
+            <p><a href="tel:+41216411280">+41 216411280</a></p>
+            <p><a href="mailto:info@swiss-trustees.com">info@swiss-trustees.com</a></p>
+        </div>
+    </div>
+</section>
+{% endblock %}
